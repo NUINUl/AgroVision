@@ -9,8 +9,8 @@ Diagnóstico de cultivos y manejo inteligente del riego. Prototipo del proyecto 
 | Exploración de datos | `informes/01_eda.ipynb` | Análisis de datos tabulares e imágenes | No aplica |
 | Supervisado | `informes/02_supervisado.ipynb` | Compara regresión lineal, Random Forest, Gradient Boosting y KNN sobre el tipo de cultivo | `modelos/supervisado/modelo_supervisado.joblib` |
 | No supervisado | `informes/03_no_supervisado.ipynb` | Agrupa parcelas con K-Means y clustering jerárquico; PCA en 2D | `modelos/no_supervisado/modelo_no_supervisado.joblib` |
-| CNN | `informes/04_cnn.ipynb` | Clasifica hojas con PyTorch | `informes/checkpoints/best_cnn_plantvillage.pt` |
-| Refuerzo | `informes/05_refuerzo.ipynb` | Q-learning para decidir el riego (entorno en `src/parcela_env.py`) | `informes/models/q_table_parcela.npy` |
+| CNN | `informes/04_cnn.ipynb` | Clasifica hojas con PyTorch | `modelos/cnn/best_cnn_plantvillage.pt` |
+| Refuerzo | `informes/05_refuerzo.ipynb` | Q-learning para decidir el riego (entorno en `src/parcela_env.py`) | `modelos/refuerzo/q_table_parcela.npy` |
 
 `informes/04_cnn_GPU.ipynb` es una variante de la CNN para otras tarjetas gráficas (DirectML en AMD/Intel).
 
@@ -57,8 +57,8 @@ Abre la carpeta `informes/` y ejecuta los cuadernos en orden (01 a 05) con **Run
 ```
 AgroVision/
 ├── datasets/          Datos tabulares e imágenes
-├── informes/          Cuadernos, gráficas y modelos
-├── modelos/           Modelos supervisado y no supervisado
+├── informes/          Cuadernos
+├── modelos/           Modelos y gráficas por tipo de entrenamiento
 ├── src/               Entorno de Gymnasium
 ├── environment.yml
 ├── requirements.txt
