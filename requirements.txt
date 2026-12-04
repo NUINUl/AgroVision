@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+matplotlib
+seaborn
+joblib
+pillow
+jupyterlab
+torch
+torchvision
+gymnasium
+streamlit
